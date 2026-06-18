@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercícios de Funções JavaScript</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#1e88e5;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#1565c0;
+    padding:10px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    background:#0d47a1;
+    padding:8px 12px;
+    border-radius:5px;
+}
+
+nav a:hover{
+    background:#08306b;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+    margin-top:10px;
+    padding:8px 15px;
+    cursor:pointer;
+}
+
+.resultado{
+    margin-top:10px;
+    font-weight:bold;
+    color:#1565c0;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Exercícios de Funções JavaScript</h1>
+<p>Clique em uma questão para visualizar</p>
+</header>
+
+<nav>
+<a href="#q1">1</a>
+<a href="#q2">2</a>
+<a href="#q3">3</a>
+<a href="#q4">4</a>
+<a href="#q5">5</a>
+<a href="#q6">6</a>
+<a href="#q7">7</a>
+<a href="#q8">8</a>
+<a href="#q9">9</a>
+<a href="#q10">10</a>
+</nav>
+
+<section id="q1">
+<h2>1. Saudação Personalizada</h2>
+<button onclick="questao1()">Executar</button>
+<div id="r1" class="resultado"></div>
+</section>
+
+<section id="q2">
+<h2>2. Dobro de um Número</h2>
+<button onclick="questao2()">Executar</button>
+<div id="r2" class="resultado"></div>
+</section>
+
+<section id="q3">
+<h2>3. Soma de Dois Valores</h2>
+<button onclick="questao3()">Executar</button>
+<div id="r3" class="resultado"></div>
+</section>
+
+<section id="q4">
+<h2>4. Verificar Maioridade</h2>
+<button onclick="questao4()">Executar</button>
+<div id="r4" class="resultado"></div>
+</section>
+
+<section id="q5">
+<h2>5. Área do Retângulo</h2>
+<button onclick="questao5()">Executar</button>
+<div id="r5" class="resultado"></div>
+</section>
+
+<section id="q6">
+<h2>6. Número Par ou Ímpar</h2>
+<button onclick="questao6()">Executar</button>
+<div id="r6" class="resultado"></div>
+</section>
+
+<section id="q7">
+<h2>7. Média de Notas</h2>
+<button onclick="questao7()">Executar</button>
+<div id="r7" class="resultado"></div>
+</section>
+
+<section id="q8">
+<h2>8. Maior Número</h2>
+<button onclick="questao8()">Executar</button>
+<div id="r8" class="resultado"></div>
+</section>
+
+<section id="q9">
+<h2>9. Calculadora Simples</h2>
+<button onclick="questao9()">Executar</button>
+<div id="r9" class="resultado"></div>
+</section>
+
+<section id="q10">
+<h2>10. Sistema de Folha de Pagamento</h2>
+<button onclick="questao10()">Executar</button>
+<div id="r10" class="resultado"></div>
+</section>
+
+<script>
+// 1
+function saudacao(nome){
+    return `Olá, ${nome}! Seja bem-vindo!`;
+}
+
+function questao1(){
+    document.getElementById("r1").innerHTML =
+    saudacao("João");
+}
+
+// 2
+function dobro(numero){
+    return numero * 2;
+}
+
+function questao2(){
+    document.getElementById("r2").innerHTML =
+    dobro(10);
+}
+
+// 3
+function somar(num1,num2){
+    return num1 + num2;
+}
+
+function questao3(){
+    document.getElementById("r3").innerHTML =
+    somar(15,20);
+}
+
+// 4
+function maioridade(idade){
+    if(idade >= 18){
+        return "Maior de idade";
+    }else{
+        return "Menor de idade";
+    }
+}
+
+function questao4(){
+    document.getElementById("r4").innerHTML =
+    maioridade(17);
+}
+
+// 5
+function areaRetangulo(largura,altura){
+    return largura * altura;
+}
+
+function questao5(){
+    document.getElementById("r5").innerHTML =
+    areaRetangulo(10,5);
+}
+
+// 6
+function parOuImpar(numero){
+    if(numero % 2 === 0){
+        return "Par";
+    }else{
+        return "Ímpar";
+    }
+}
+
+function questao6(){
+    document.getElementById("r6").innerHTML =
+    parOuImpar(11);
+}
+
+// 7
+function calcularMedia(n1,n2,n3){
+    let media = (n1+n2+n3)/3;
+
+    if(media >= 7){
+        return "Aprovado";
+    }else if(media >= 5){
+        return "Recuperação";
+    }else{
+        return "Reprovado";
+    }
+}
+
+function questao7(){
+    document.getElementById("r7").innerHTML =
+    calcularMedia(8,7,9);
+}
+
+// 8
+function maiorNumero(a,b,c){
+    return Math.max(a,b,c);
+}
+
+function questao8(){
+    document.getElementById("r8").innerHTML =
+    maiorNumero(12,50,30);
+}
+
+// 9
+function calculadora(n1,n2,operacao){
+
+    if(operacao === "+"){
+        return n1 + n2;
+    }
+
+    if(operacao === "-"){
+        return n1 - n2;
+    }
+
+    if(operacao === "*"){
+        return n1 * n2;
+    }
+
+    if(operacao === "/"){
+        return n1 / n2;
+    }
+
+    return "Operação inválida";
+}
+
+function questao9(){
+    document.getElementById("r9").innerHTML =
+    calculadora(10,5,"*");
+}
+
+// 10
+function calcularSalario(nome, valorHora, horasTrabalhadas){
+
+    let salarioBruto = valorHora * horasTrabalhadas;
+    let desconto = salarioBruto * 0.10;
+    let salarioLiquido = salarioBruto - desconto;
+
+    return `
+    Funcionário: ${nome}<br>
+    Salário Bruto: R$ ${salarioBruto.toFixed(2)}<br>
+    Desconto: R$ ${desconto.toFixed(2)}<br>
+    Salário Líquido: R$ ${salarioLiquido.toFixed(2)}
+    `;
+}
+
+function questao10(){
+    document.getElementById("r10").innerHTML =
+    calcularSalario("João",20,160);
+}
+
+</script>
+
+</body>
+</html>
